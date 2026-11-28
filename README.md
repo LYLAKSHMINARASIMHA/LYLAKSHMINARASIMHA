@@ -27,6 +27,10 @@ present 🎓 B.Tech 3rd Year CSE Student at RR KITS College
   [ This project is a simple web page built using ReactJS.  
   The goal of this project was to learn the basics of React such as components, props and project structure.
   project_link: https://lylakshminarasimha.github.io/react-form-project/ ]
+- **Shopping Site** – An e-commerce website developed using Python and Flask. I built this project to improve my existing skills, learn new technologies, and gain practical experience in web development.
+
+  **Live Website:** [HTTPS://shopping-site](https://shopping-site-jcw0.onrender.com/)
+
 
 ---
 ### 💬 Ask me about
