@@ -32,7 +32,7 @@ present 🎓 B.Tech 4th Year CSE Student at RR KITS College
 - **Shopping Site** – An e-commerce website developed using Python and Flask. I built this project to improve my existing skills, learn new technologies, and gain practical experience in web development.
 - 
   **Live Website:** [https://shopping-site](https://shopping-site-jcw0.onrender.com/)
-  
+- 
   **GitHub:** [https://github.com/LYLAKSHMINARASIMHA/shopping-site]
 
 ---
