@@ -1,7 +1,7 @@
-## Hi there 👋 I'm L Y LakshmiNarasimha (Yogi)
+## Hi there 👋 I'm L Y LakshmiNarasimha
 
-present 🎓 B.Tech 3rd Year CSE Student at RR KITS College  
-💻 Interested in Software Development & Databases  
+present 🎓 B.Tech 4th Year CSE Student at RR KITS College  
+💻 Interested in Software Development, Databases, and exploring new technologies, especially Artificial Intelligence (AI)
 
 ---
 
@@ -10,13 +10,14 @@ present 🎓 B.Tech 3rd Year CSE Student at RR KITS College
 - Java  
 - Python  
 - HTML, CSS  
-- JavaScript  
+- JavaScript
+- ReactJs
 
 ---
 
 ### 🌱 Currently learning
 - SQL (Database concepts)
-- ReactJs
+- Artificial Intelligence (AI) Development
 
 ---
 
@@ -25,16 +26,17 @@ present 🎓 B.Tech 3rd Year CSE Student at RR KITS College
 - AI-Chatbot developed using Python
 - React-Form-Project
   [ This project is a simple web page built using ReactJS.  
-  The goal of this project was to learn the basics of React such as components, props and project structure.
-  project_link: https://lylakshminarasimha.github.io/react-form-project/ ]
+  The goal of this project was to learn the basics of React such as components, props and project structure.]
+  **Project_link:** [https://react-form-project](https://lylakshminarasimha.github.io/react-form-project/)
+  
 - **Shopping Site** – An e-commerce website developed using Python and Flask. I built this project to improve my existing skills, learn new technologies, and gain practical experience in web development.
 
-  **Live Website:** [HTTPS://shopping-site](https://shopping-site-jcw0.onrender.com/)
-
+  **Live Website:** [https://shopping-site](https://shopping-site-jcw0.onrender.com/)
+  **GitHub:** [https://github.com/LYLAKSHMINARASIMHA/shopping-site]
 
 ---
 ### 💬 Ask me about
-- C Programming  
+- Python  
 - JavaScript  
 - Basics of Databases  
 
@@ -42,9 +44,9 @@ present 🎓 B.Tech 3rd Year CSE Student at RR KITS College
 
 ### 📫 How to reach me
 <!-- GitHub: https://github.com/your-username  -->
-- Email: lylakshminarasimha@gmail.com
-- linkedin: https://www.linkedin.com/in/l-y-lakshminarasimha
+- **Email:** lylakshminarasimha@gmail.com
+- **Linkedin:** [www.linkedin.com/L Y Lakshminarasimha](https://www.linkedin.com/in/l-y-lakshminarasimha)
 ---
 
-### ⚡ Fun fact
-I enjoy learning how real-world applications store and use data.
+### ⚡ Fun Fact
+I enjoy exploring new technologies, especially Artificial Intelligence (AI), Python, and web development. I like learning how real-world applications work and experimenting with new ideas through coding.
